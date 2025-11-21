@@ -1,0 +1,8 @@
+{
+  "name": "Israeli Massage Therapy",
+  "description": "A professional website for a massage therapist educated in Israel, featuring AI-powered chat and posture analysis in Russian.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
